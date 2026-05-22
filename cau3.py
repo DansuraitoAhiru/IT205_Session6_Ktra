@@ -18,5 +18,5 @@ while True:
         box_count+=1
         box_number+=1
 
-print(f"Tổng số thùng hàng hợp lệ đã đếm: {box_count}")
-print(f"Tổng số lượng sản phẩm thu được: {total_quantity}")
+print(f"Tổng số thùng hàng hợp lệ đã đếm: {box_count} thùng")
+print(f"Tổng số lượng sản phẩm thu được: {total_quantity} sản phẩm")
