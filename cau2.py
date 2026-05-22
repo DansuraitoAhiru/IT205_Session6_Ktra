@@ -2,7 +2,7 @@ password = "123456"
 max_count = 3
 
 for count in range(1, max_count+1):
-    pass_input = input("Nhập mật khẩu: ").strip().lower()
+    pass_input = input("Nhập mật khẩu: ")
 
     if count == max_count and pass_input != password:
         print("Tài khoản đã bị khóa!")
